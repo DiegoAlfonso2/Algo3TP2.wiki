@@ -4,6 +4,8 @@
 #### Pantano: En modo humanoide no es posible atravesarlo. En modo alterno las unidades terrestres tardan el doble que una superficie rocosa. No entiendo que quiere decir eso...
 **Respuesta de Gabriel**: ???
 
+#### Espinas: Causa un 5% de daño a quien la atraviese, independientemente del modo en que se halle. Como redondeamos el 5%? Un AlgoFormer se puede morir por atravesarla con poca vida? La Burbuja Inmaculada lo proteje de este daño?
+
 #### Cuando el Superion / Menasor se destransforma, como se distribuye entre los AlgoFormers integrantes el daño que recibió? Podría terminar alguno muerto?
 **Respuesta de Gabriel**: ???
 
